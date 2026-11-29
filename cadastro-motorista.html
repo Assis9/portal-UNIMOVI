@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar motorista - UNIMOVI</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="JS/Script.js" defer></script>
+    <script src="JS/cadastro-motorista.js" defer></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+
+    <style>
+        .formMotorista {
+            max-width: 700px;
+            margin: 25px auto;
+        }
+
+        .formMotorista label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #06275e;
+        }
+
+        .formMotorista input,
+        .formMotorista select,
+        .formMotorista textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--corBorda);
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 16px;
+            background-color: #fff;
+            margin-bottom: 12px;
+        }
+
+        .formMotorista textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+
+        .formMotorista .acoesForm {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .formMotorista .acoesForm .btnSala {
+            margin-top: 0;
+        }
+
+        .formMotorista .cancelar {
+            color: #06275e;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="imagens/logo.jpeg" alt="Logo da Unimovi" width="50">
+            <div>
+                <h1>PORTAL UNIMOVI</h1>
+                <p>CAMPINAS • UNISAL</p>
+            </div>
+        </div>
+        <nav>
+            <a href="inicio.html">Início</a>
+            <a href="horarios.html">Horários</a>
+            <a href="vans_E_Fretados.html">Vans e Fretados</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+        <a class="entrar" id="entrar">
+            <img src="imagens/entrar.png" width="30">
+            <span id="nome-usuario">Entrar</span>
+        </a>
+    </header>
+
+    <main>
+        <section>
+            <div class="destaque" style="display: block;">
+                <h2>CADASTRAR MOTORISTA</h2>
+
+                <form class="container formMotorista" id="form-cadastro-motorista">
+                    <h3>Dados do motorista</h3>
+
+                    <label for="nome-motorista">Nome ou empresa</label>
+                    <input type="text" id="nome-motorista" name="nome-motorista" maxlength="80"
+                           placeholder="Ex.: Walter Transporte Escolar" required>
+
+                    <label for="veiculo">Veículo</label>
+                    <select id="veiculo" name="veiculo" required>
+                        <option value="">Selecione...</option>
+                        <option value="VAN">Van</option>
+                        <option value="CARRO PARTICULAR">Carro particular</option>
+                        <option value="ÔNIBUS">Ônibus</option>
+                        <option value="MICRO-ÔNIBUS">Micro-ônibus</option>
+                    </select>
+
+                    <label for="cidades">Cidades atendidas</label>
+                    <input type="text" id="cidades" name="cidades" maxlength="80"
+                           placeholder="Ex.: Campinas/Indaiatuba" required>
+
+                    <label for="rotas">Bairros e rotas</label>
+                    <textarea id="rotas" name="rotas" maxlength="200"
+                              placeholder="Ex.: Centro | Vila Nova | Taquaral (separe os bairros com barra ( | )" required></textarea>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" maxlength="16"
+                           placeholder="(19) 99999-9999"
+                           pattern="\(?\d{2}\)?\s?9?\d{4}-?\d{4}"
+                           title="Informe o telefone com DDD, por exemplo (19) 99999-9999" required>
+
+                    <div class="acoesForm">
+                        <button type="submit" class="btnSala">Salvar motorista</button>
+                        <a class="cancelar" href="vans_E_Fretados.html">Cancelar</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <div class="rodape">
+                <div class="ordenarFlex">
+                    <img src="imagens/logo.jpeg" alt="logo" width="50">
+                    <h3>PORTAL UNIMOVI</h3>
+                </div>
+                <h3>Dúvidas ou sugestões? <br>
+                <a href="#">contato@unimovi.com.br</a></h3>
+            </div>
+        </section>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários - UNIMOVI</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="JS/Script.js" defer></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="imagens/logo.jpeg" alt="Logo da Unimovi" width="50">
+            <div>
+                <h1>PORTAL UNIMOVI</h1>
+                <p>CAMPINAS • UNISAL</p>
+            </div>
+        </div>
+        <nav>
+            <a href="inicio.html">Início</a>
+            <a href="horarios.html">Horários</a>
+            <a href="vans_E_Fretados.html">Vans e Fretados</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+        <a class="entrar" id="entrar">
+            <img src="imagens/entrar.png" width="30">
+            <span id="nome-usuario">Entrar</span>
+        </a>
+    </header>
+
+    <main>
+        <section>
+            <div class="destaqueMapa">
+                <h2>MAPA UNISAL</h2>
+                <div>
+                    <form class="container" id="form-busca-sala">
+                        <h3>Buscar Sala</h3>
+                        <div class="grupo">
+                            <input type="text" id="campo-sala" placeholder="🔵 Local de Interesse" required>
+                            <button type="submit" class="btnSala">Buscar sala</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="containerMapa">
+                    <h3>MAPA</h3>
+                    <p id="mensagem-busca" hidden></p>
+                    <img id="imagem-mapa" src="imagens/mapa.jpeg" alt="Mapa UNISAL" style="max-width: 100%;">
+
+                    <div class="containerPiso">
+                        <h3>PISO</h3>
+                        <button class="cardPiso" data-piso="3">
+                            <div class="ordenarFlex">
+                                <p class="numDestaque">3</p>
+                            </div>
+                        </button>
+
+                        <button class="cardPiso" data-piso="2">
+                            <div class="ordenarFlex">
+                                <p class="numDestaque">2</p>
+                            </div>
+                        </button>
+
+                        <button class="cardPiso" data-piso="1">
+                            <div class="ordenarFlex">
+                                <p class="numDestaque">1</p>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <div class="rodape">
+                <div class="ordenarFlex">
+                    <img src="imagens/logo.jpeg" alt="logo" width="50">
+                    <h3>PORTAL UNIMOVI</h3>
+                </div>
+                <h3>Dúvidas ou sugestões? <br>
+                <a href="#">contato@unimovi.com.br</a>
+            </div>
+        </section>
+    </footer>
+        
+    
+</body>
+</html>

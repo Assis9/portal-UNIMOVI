@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - UNIMOVI</title>
+    <link rel="stylesheet" href="css/inicio.css">
+    <script src="JS/Script.js" defer></script>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="imagens/logo.jpeg" alt="Logo da Unimovi" width="50">
+            <div>
+                <h1>PORTAL UNIMOVI</h1>
+                <p>CAMPINAS • UNISAL</p>
+            </div>
+        </div>
+        <nav>
+            <a href="inicio.html">Início</a>
+            <a href="horarios.html">Horários</a>
+            <a href="vans_E_Fretados.html">Vans e Fretados</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+        <a class="entrar" id="entrar">
+            <img src="imagens/entrar.png" width="30">
+            <span id="nome-usuario">Entrar</span>
+        </a>
+    </header>
+    
+    <main>
+        <section>
+            <div class="destaque">
+                <h2>MOBILIDADE QUE <br>
+                    ATENDE CAMPINAS <br>
+                    E REGIÃO.</h2>
+                <div style="margin-top: 40px;">
+                    <p>Encontre rotas, horários e contatos <br>
+                        de ônibus e fretados com facilidade, <br>
+                        com o UNIMOVI você sabe o caminho.</p>
+                    <form class="buscarRotas" id="form-rota">
+                        <h3>Buscar Rota</h3>
+                        <div class="grupo">
+                            <input type="text" id="local-de-partida" placeholder="🔵 Local de Partida" required>
+                            <input type="text" id="local-de-chegada" placeholder="🔷 Local de Chegada" required>
+                            <button type="submit">Buscar Rota</button>
+                        </div>
+                    </form>
+                </div>
+                <img class="unisal1" src="imagens/unisal1.png" alt="Imagem da unisal">
+            </div>
+        </section>
+    </main>
+</body>
+</html>
