@@ -60,7 +60,7 @@ if (formUsuario) {
             localStorage.setItem('senhaCadastrada', senhaCasdastrada);
             localStorage.setItem('logado', 'true');
             localStorage.removeItem('admin-logado');
-            window.location.href = 'inicio.html';
+            window.location.href = 'index.html';
         } else {
             alert('E-mail já registrado, tente logar com sua conta.');
         }
@@ -87,20 +87,20 @@ if (formLogin) {
                 if (usuario === usuarioCadastrado){
                     localStorage.setItem('logado', 'true');
                     localStorage.removeItem('admin-logado');
-                    window.location.href = 'inicio.html';
+                    window.location.href = 'index.html';
                 } else {
                     alert('Usuário incorreto.');
                 }
             } else if (usuario === admin && senha === admin) {
                 localStorage.setItem('admin-logado', 'true');
-                window.location.href = 'inicio.html';
+                window.location.href = 'index.html';
                 localStorage.removeItem('logado');
             } else {
                 alert('Senha incorreta.');
             }
         } else if (usuario === admin && senha === admin) {
             localStorage.setItem('admin-logado', 'true');
-            window.location.href = 'inicio.html';
+            window.location.href = 'index.html';
             localStorage.removeItem('logado');
         } else {
             alert('Realize seu cadastro.');
